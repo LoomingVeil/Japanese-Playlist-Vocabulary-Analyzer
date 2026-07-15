@@ -1,0 +1,9 @@
+.env
+.vscode/settings.json
+cookie_updator_v1.py
+exclusion_data.json
+unused_files/
+lyrics/
+word_frequency/
+headers.json
+playlist.json
